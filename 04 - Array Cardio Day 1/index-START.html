@@ -53,8 +53,12 @@
 
     // Array.prototype.reduce()
     // 4. How many years did all the inventors live all together?
+    const lifeTime = inventors.reduce((a,b) => a + (b.passed - b.year) , 0)
+    console.log(lifeTime)
 
     // 5. Sort the inventors by years lived
+    const sortLifeTime = inventors.sort((a,b) => (b.passed - b.year) - (a.passed - a.year))
+    console.table(sortLifeTime)
 
     // 6. create a list of Boulevards in Paris that contain 'de' anywhere in the name
     // https://en.wikipedia.org/wiki/Category:Boulevards_in_Paris
